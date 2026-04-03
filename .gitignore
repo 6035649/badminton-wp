@@ -1,0 +1,42 @@
+# WordPress .gitignore
+# Core WordPress files
+wp-config.php
+wp-config-sample.php
+
+# wp-content/uploads/ (media uploads)
+/wp-content/uploads/
+
+# wp-content/upgrade/ (temporary upgrade files)
+/wp-content/upgrade/
+
+# wp-content/cache/ (cache files)
+/wp-content/cache/
+
+# wp-content/plugins/ (if you want to ignore plugins, but usually not)
+/wp-content/plugins/
+
+# wp-content/themes/ (if you want to ignore themes, but usually not)
+/wp-content/themes/
+
+# Logs
+*.log
+error_log
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Node.js (if using)
+node_modules/
+
+# Composer (if using)
+vendor/
